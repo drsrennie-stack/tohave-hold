@@ -24,7 +24,7 @@
 </header>
 <main id="main" class="wrap" tabindex="-1">
 
-<div class="page-head"><h1>Make an appointment</h1><p>Fill this in and it writes a text or email to us for you. You press send, and we'll reply to set a time.</p></div>
+<div class="page-head"><h1>Make an appointment</h1><p>Tell us a little about your event. We'll put it into a text or email for you, and all you have to do is press send. Then we'll write back to set a time.</p></div>
 <div class="ask">
 <form id="ask" novalidate>
   <div class="fields">
@@ -32,10 +32,10 @@
     <div><label for="type">What are you planning?</label><select id="type" name="type"><option>Wedding</option><option>Shower or engagement party</option><option>Birthday or anniversary</option><option>Graduation</option><option>Celebration of life</option><option>Company event or benefit</option><option>Something else</option></select></div>
     <div><label for="date">Event date <span class="opt">(if you know it)</span></label><input type="date" id="date" name="date"></div>
     <div><label for="place">Venue or town <span class="opt">(optional)</span></label><input id="place" name="place"></div>
-    <div class="full"><label for="when">Good days and times to meet</label><input id="when" name="when" aria-describedby="when-err" required><p class="err" id="when-err" hidden>Please add a day or time that works for you.</p></div>
-    <div class="full"><label for="pieces">Pieces you'd like to see <span class="opt">(optional)</span></label><textarea id="pieces" name="pieces"></textarea></div>
+    <div class="full"><label for="when">When could you come by?</label><input id="when" name="when" aria-describedby="when-err" required><p class="err" id="when-err" hidden>Please add a day or time that works for you.</p></div>
+    <div class="full"><label for="pieces">Anything you'd like to see? <span class="opt">(optional)</span></label><textarea id="pieces" name="pieces"></textarea></div>
   </div>
-  <div class="go" style="margin-top:32px"><button class="btn" type="submit" data-by="text">Write my text</button><button class="btn line" type="submit" data-by="email">Write my email</button></div>
+  <div class="go" style="margin-top:32px"><button class="btn" type="submit" data-by="text">Text us</button><button class="btn line" type="submit" data-by="email">Email us</button></div>
   <p class="fine" id="sent" role="status"></p>
   <div id="copybox" hidden><label for="message" style="margin-top:20px">Your message</label><textarea id="message" readonly rows="8"></textarea><button class="btn line" type="button" id="copy" style="margin-top:14px">Copy message</button></div>
   <p class="fine">This page doesn't save anything you type.</p>
@@ -49,7 +49,7 @@
   </dl>
 </div>
 </div>
-<section class="band" aria-labelledby="hold" style="padding-bottom:0"><h2 id="hold">Know your date, but not your decor?</h2><p style="margin:18px 0 26px;max-width:56ch;color:var(--soft)">You can hold your date with a retainer and choose your pieces later. It's non-refundable, and it goes toward your final balance.</p><a class="btn line" href="https://to-have-hold.booqableshop.com/products/reserve-my-day" target="_blank" rel="noopener">Hold my date</a></section>
+<section class="band" aria-labelledby="hold" style="padding-bottom:0"><h2 id="hold">Have a date, but still deciding?</h2><p style="margin:18px 0 26px;max-width:56ch;color:var(--soft)">You can pay a retainer to hold your date now and pick your decor later. The retainer isn't refundable, but it does go toward your final balance.</p><a class="btn line" href="https://to-have-hold.booqableshop.com/products/reserve-my-day" target="_blank" rel="noopener">Hold my date</a></section>
 
 </main>
 <footer class="wrap"><div class="foot">
@@ -85,7 +85,7 @@
     var lines=["Hi, I'd like to make an appointment.","Name: "+v("name"),"Event: "+v("type")];
     if(d) lines.push("Event date: "+d);
     if(v("place")) lines.push("Where: "+v("place"));
-    lines.push("Good times to meet: "+v("when"));
+    lines.push("When I could come by: "+v("when"));
     if(v("pieces")) lines.push("I'd like to see: "+v("pieces"));
     var msg=lines.join("\n"), email=ev.submitter&&ev.submitter.dataset.by==="email";
     $("message").value=msg; $("copybox").hidden=false;

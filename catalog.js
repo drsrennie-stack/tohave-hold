@@ -94,8 +94,8 @@
     /* Only retire pieces when the store sent its whole list. */
     var total=j.meta&&j.meta.total_count;
     if(!total||j.data.length>=total) Object.keys(have).forEach(function(s){ if(!live[s]) have[s].remove(); });
-    source="Prices come straight from the rental store.";
+    source="Prices are up to date.";
     show();
   })
-  .catch(function(){ source="These are our most recent saved prices. The store shows the current ones."; show(); });
+  .catch(function(){ source="These prices may have changed, so check the store for today's."; show(); });
 })();
