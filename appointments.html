@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make an appointment | To Have &amp; Hold</title>
+<meta name="description" content="Visit To Have &amp; Hold in Bancroft, WI by appointment. Text, call or send your event details.">
+<meta property="og:title" content="Make an appointment | To Have &amp; Hold">
+<meta property="og:description" content="Visit To Have &amp; Hold in Bancroft, WI by appointment. Text, call or send your event details.">
+<meta property="og:image" content="https://drsrennie-stack.github.io/tohave-hold/images/share.jpg">
+<meta property="og:type" content="website">
+<link rel="preload" href="fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="logo" href="index.html" target="_top"><img src="images/logo.png" width="420" height="379" alt="To Have &amp; Hold Event Decor, home"></a>
+  <nav aria-label="Main"><ul>
+    <li><a href="rentals.html" target="_top">Rentals</a></li>
+    <li><a href="bundle-designer.html" target="_top">Design a bundle</a></li>
+    <li><a href="appointments.html" target="_top" aria-current="page">Appointments</a></li>
+  </ul></nav>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+
+<div class="page-head"><h1>Make an appointment</h1><p>Fill this in and it writes a text or email to us for you. You press send, and we'll reply to set a time.</p></div>
+<div class="ask">
+<form id="ask" novalidate>
+  <div class="fields">
+    <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-err"><p class="err" id="name-err" hidden>Please add your name.</p></div>
+    <div><label for="type">What are you planning?</label><select id="type" name="type"><option>Wedding</option><option>Shower or engagement party</option><option>Birthday or anniversary</option><option>Graduation</option><option>Celebration of life</option><option>Company event or benefit</option><option>Something else</option></select></div>
+    <div><label for="date">Event date <span class="opt">(if you know it)</span></label><input type="date" id="date" name="date"></div>
+    <div><label for="place">Venue or town <span class="opt">(optional)</span></label><input id="place" name="place"></div>
+    <div class="full"><label for="when">Good days and times to meet</label><input id="when" name="when" aria-describedby="when-err" required><p class="err" id="when-err" hidden>Please add a day or time that works for you.</p></div>
+    <div class="full"><label for="pieces">Pieces you'd like to see <span class="opt">(optional)</span></label><textarea id="pieces" name="pieces"></textarea></div>
+  </div>
+  <div class="go" style="margin-top:32px"><button class="btn" type="submit" data-by="text">Write my text</button><button class="btn line" type="submit" data-by="email">Write my email</button></div>
+  <p class="fine" id="sent" role="status"></p>
+  <div id="copybox" hidden><label for="message" style="margin-top:20px">Your message</label><textarea id="message" readonly rows="8"></textarea><button class="btn line" type="button" id="copy" style="margin-top:14px">Copy message</button></div>
+  <p class="fine">This page doesn't save anything you type.</p>
+</form>
+<div>
+  <img src="images/statement-mirror.webp" width="1125" height="1500" alt="Tall arched mirror with flowers at the entrance to a barn reception" loading="lazy">
+  <dl class="reach">
+    <dt>Text or call</dt><dd><a href="tel:+17156152900">(715) 615-2900</a></dd>
+    <dt>Email</dt><dd><a href="mailto:admin@tohaveholddecor.com">admin@tohaveholddecor.com</a></dd>
+    <dt>Message</dt><dd><a href="https://www.facebook.com/tohaveandhold" target="_blank" rel="noopener">Facebook</a></dd>
+  </dl>
+</div>
+</div>
+<section class="band" aria-labelledby="hold" style="padding-bottom:0"><h2 id="hold">Know your date, but not your decor?</h2><p style="margin:18px 0 26px;max-width:56ch;color:var(--soft)">You can hold your date with a retainer and choose your pieces later. It's non-refundable, and it goes toward your final balance.</p><a class="btn line" href="https://to-have-hold.booqableshop.com/products/reserve-my-day" target="_blank" rel="noopener">Hold my date</a></section>
+
+</main>
+<footer class="wrap"><div class="foot">
+  <p><strong>To Have &amp; Hold Event Decor</strong><br>Bancroft, Wisconsin. By appointment only.<br>Serving Portage, Waushara, Waupaca, Wood and Marathon counties.</p>
+  <ul aria-label="Contact">
+    <li><a href="tel:+17156152900">(715) 615-2900</a></li>
+    <li><a href="https://www.facebook.com/tohaveandhold" target="_blank" rel="noopener">Facebook</a></li>
+    <li><a href="https://www.instagram.com/to.have.and.hold" target="_blank" rel="noopener">Instagram</a></li>
+  </ul>
+  <ul aria-label="Policies">
+    <li><a href="privacy-policy.html" target="_top">Privacy</a></li>
+    <li><a href="terms-of-use.html" target="_top">Terms</a></li>
+    <li><a href="accessibility-statement.html" target="_top">Accessibility</a></li>
+  </ul>
+</div></footer>
+<script>
+(function(){
+  "use strict";
+  var $=function(id){ return document.getElementById(id); };
+  try{ var b=sessionStorage.getItem("thhBundle"); if(b) $("pieces").value=b; }catch(e){}
+  function need(id){
+    var bad=!$(id).value.trim();
+    $(id).setAttribute("aria-invalid",String(bad)); $(id+"-err").hidden=!bad;
+    return !bad;
+  }
+  ["name","when"].forEach(function(id){ $(id).addEventListener("input",function(){ if($(id).getAttribute("aria-invalid")==="true") need(id); }); });
+  $("ask").addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var bad=["name","when"].filter(function(id){ return !need(id); });
+    if(bad.length){ $(bad[0]).focus(); return; }
+    var v=function(id){ return $(id).value.trim(); };
+    var d=v("date"); if(d){ d=new Date(d+"T12:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"}); }
+    var lines=["Hi, I'd like to make an appointment.","Name: "+v("name"),"Event: "+v("type")];
+    if(d) lines.push("Event date: "+d);
+    if(v("place")) lines.push("Where: "+v("place"));
+    lines.push("Good times to meet: "+v("when"));
+    if(v("pieces")) lines.push("I'd like to see: "+v("pieces"));
+    var msg=lines.join("\n"), email=ev.submitter&&ev.submitter.dataset.by==="email";
+    $("message").value=msg; $("copybox").hidden=false;
+    $("sent").textContent=email?"Your email app should open with the message ready. Press send there.":"Your messages app should open with the text ready. Press send there. If nothing opens, copy the message below and text it to (715) 615-2900.";
+    location.href=email?"mailto:admin@tohaveholddecor.com?subject="+encodeURIComponent("Appointment request")+"&body="+encodeURIComponent(msg.replace(/\n/g,"\r\n")):"sms:+17156152900?&body="+encodeURIComponent(msg);
+  });
+  $("copy").addEventListener("click",function(){
+    var ok=function(){ $("sent").textContent="Copied."; }, no=function(){ $("message").select(); $("sent").textContent="Select the message and copy it."; };
+    if(navigator.clipboard) navigator.clipboard.writeText($("message").value).then(ok,no); else no();
+  });
+})();
+</script>
+<script>
+(function(){
+  if(window.parent===window) return;
+  function send(){ window.parent.postMessage({type:"iframe-height",id:"thh-appointments",height:document.documentElement.scrollHeight},"*"); }
+  addEventListener("load",send); addEventListener("resize",send);
+  if(window.ResizeObserver) new ResizeObserver(send).observe(document.body);
+})();
+</script>
+</body>
+</html>
