@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Design a bundle | To Have &amp; Hold</title>
-<meta name="description" content="Tell us your date, your budget and the look you love. We will put together a decor bundle from the To Have and Hold collection that fits.">
+<meta name="description" content="Tell us your date, your budget and the look you love. See a set of To Have and Hold rentals that fits.">
 <link rel="stylesheet" href="site.css">
 <style>
 :root{
@@ -242,14 +242,14 @@ footer.legal a{color:var(--rose-deeper)}
 </header>
 
 <main id="main" class="wrap" tabindex="-1">
-<div class="page-head"><h1>Design a bundle</h1><p>Tell us your date, your budget and the look you like. This pulls pieces from the collection that work together, and you can swap anything before you reserve.</p></div>
+<div class="page-head"><h1>Design a bundle</h1><p>Tell us your date, your budget and the look you like. You'll get a few sets of rentals to start from, and you can swap anything you don't love.</p></div>
 
     <form id="brief" novalidate>
 
       <section class="step" aria-labelledby="s1">
         <span class="step-num">Step one</span>
         <h2 id="s1">Your day</h2>
-        <p class="hint">Guest count helps us get the number of centerpieces and table pieces right.</p>
+        <p class="hint">Your guest count tells us about how many tables you'll need to decorate.</p>
         <div class="grid-fields">
           <div>
             <label class="fld" for="eventType">What are we decorating?</label>
@@ -275,7 +275,7 @@ footer.legal a{color:var(--rose-deeper)}
       <section class="step" aria-labelledby="s2">
         <span class="step-num">Step two</span>
         <h2 id="s2">Your decor budget</h2>
-        <p class="hint">This is what you want to spend on rentals. We will build to it, not past it.</p>
+        <p class="hint">How much would you like to spend on rentals? We'll stay under it.</p>
         <div class="budget-row">
           <p class="budget-figure" id="budgetFigure" aria-hidden="true">$1,500</p>
           <div class="budget-slider">
@@ -293,7 +293,7 @@ footer.legal a{color:var(--rose-deeper)}
             <span class="step-num">Step three</span>
             <h2 id="s3">Your look</h2>
           </legend>
-          <p class="hint">Pick one or two. Two works beautifully if you want a blend.</p>
+          <p class="hint">Pick one or two.</p>
           <ul class="styles" id="styleTiles"></ul>
           <p class="status" id="styleStatus" role="status"></p>
         </fieldset>
@@ -305,12 +305,12 @@ footer.legal a{color:var(--rose-deeper)}
             <span class="step-num">Step four</span>
             <h2 id="s4">What matters most</h2>
           </legend>
-          <p class="hint">Choose everything you care about. We spend your budget here first.</p>
+          <p class="hint">Pick as many as you like. We'll put your budget toward these first.</p>
           <ul class="chips" id="priorityChips"></ul>
         </fieldset>
         <div class="actions">
           <button type="submit" class="btn btn-dark" id="buildBtn">Build my bundles</button>
-          <p class="status" id="loadStatus" role="status">Loading the current collection.</p>
+          <p class="status" id="loadStatus" role="status">Loading today's prices.</p>
         </div>
       </section>
 
@@ -319,8 +319,8 @@ footer.legal a{color:var(--rose-deeper)}
     <section id="results" hidden aria-labelledby="resultsH" tabindex="-1">
       <p class="divider" aria-hidden="true"><span></span></p>
       <div class="step">
-        <h2 id="resultsH">Three ways to spend it</h2>
-        <p class="hint" id="resultsSub">Every piece below comes from the live collection at today's prices. Pick the one closest to what you pictured, then make it yours.</p>
+        <h2 id="resultsH">A few ideas to start with</h2>
+        <p class="hint" id="resultsSub">Pick the one that's closest to what you had in mind. You can change anything in the next step.</p>
         <div class="pkg-grid" id="pkgGrid"></div>
       </div>
     </section>
@@ -333,10 +333,10 @@ footer.legal a{color:var(--rose-deeper)}
           <div class="step">
             <div class="browse-head">
               <div>
-                <h2 id="builderH">Make it yours</h2>
-                <p class="hint" style="margin-bottom:0">Add or remove anything. Your total updates as you go.</p>
+                <h2 id="builderH">Change anything you like</h2>
+                <p class="hint" style="margin-bottom:0">Add things or take them out. Your total changes as you go.</p>
               </div>
-              <button type="button" class="btn btn-ghost btn-sm" id="backBtn">Back to the packages</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="backBtn">Back to the ideas</button>
             </div>
             <ul class="filters" id="catFilters" aria-label="Filter pieces by category"></ul>
             <p class="status" id="browseCount" role="status"></p>
@@ -361,7 +361,7 @@ footer.legal a{color:var(--rose-deeper)}
           </div>
 
           <ul class="cart-list" id="cartList"></ul>
-          <p class="cart-empty" id="cartEmpty" hidden>Nothing in the bundle yet. Add pieces from the collection.</p>
+          <p class="cart-empty" id="cartEmpty" hidden>Nothing here yet. Add something you like.</p>
 
           <button type="button" class="btn btn-primary" id="reserveBtn" style="width:100%">Reserve this bundle</button>
         </aside>
@@ -370,10 +370,10 @@ footer.legal a{color:var(--rose-deeper)}
 
       <section class="reserve" id="reserve" hidden aria-labelledby="reserveH" tabindex="-1">
         <h2 id="reserveH">Reserve your bundle</h2>
-        <p class="hint">Two ways to finish. Both get you to the same place.</p>
+        <p class="hint">You can book it online, or come see it with us first.</p>
         <ol class="steps-list">
-          <li><strong>Book it yourself.</strong> Open the store, set your rental dates at the top, then add each piece below. Checkout includes the rental agreement and payment.</li>
-          <li><strong>Or send it to us.</strong> Your bundle goes into the appointment form for you, so we can look at the pieces together and confirm your date.</li>
+          <li><strong>Book it yourself.</strong> Open the store, set your rental dates at the top, then add each item below. You'll sign the agreement and pay at checkout.</li>
+          <li><strong>Come see it first.</strong> We'll copy your list into the appointment form for you.</li>
         </ol>
         <div class="actions" style="margin-top:0">
           <a class="btn btn-primary" id="storeLink" href="#" target="_blank" rel="noopener">Open the store and book</a>
@@ -388,7 +388,7 @@ footer.legal a{color:var(--rose-deeper)}
       </section>
     </section>
 
-    <div class="fine" style="margin-top:40px"><p>Prices shown are the current rental rates for each piece and are pulled live from the To Have and Hold collection. Final pricing depends on the length of your rental period, and availability is confirmed at checkout. Delivery, setup and teardown are quoted separately.</p></div>
+    <div class="fine" style="margin-top:40px"><p>Your final price depends on how long you rent, and you'll see what's available for your date at checkout. Delivery, setup and teardown cost extra, so ask us for a quote.</p></div>
 </main>
 <footer class="wrap"><div class="foot">
   <p><strong>To Have &amp; Hold Event Decor</strong><br>Bancroft, Wisconsin. By appointment only.<br>Serving Portage, Waushara, Waupaca, Wood and Marathon counties.</p>
@@ -499,14 +499,14 @@ footer.legal a{color:var(--rose-deeper)}
   var SNAPSHOT = [{"name": "Barn Door Arch", "cents": 30000, "label": "1 week", "slug": "barn-door-arch-statement-piece", "img": "barn-door-arch-statement-piece"}, {"name": "The Outpost", "cents": 263000, "label": "1 week", "slug": "the-outpost", "img": "the-outpost"}, {"name": "Wooden Arch", "cents": 10000, "label": "1 week", "slug": "wooden-arch", "img": "wooden-arch"}, {"name": "Wooden Arch 2", "cents": 10000, "label": "1 week", "slug": "wooden-arch-2", "img": "wooden-arch-2"}, {"name": "Triangle Arch Set", "cents": 10000, "label": "1 week", "slug": "triage-arch-set", "img": "triage-arch-set"}, {"name": "Gold Metal Circle Arch, 10 ft", "cents": 7500, "label": "1 week", "slug": "gold-metal-circle-arch-10ft", "img": "gold-metal-circle-arch-10ft"}, {"name": "Black Wooden Octagon Arch with Power", "cents": 15000, "label": "1 week", "slug": "arch-black-wooden-octagon-w-power", "img": "arch-black-wooden-octagon-w-power"}, {"name": "Boxwood Backdrop, 10x10", "cents": 17500, "label": "1 week", "slug": "backdrop-boxwood-10x10", "img": "backdrop-boxwood-10x10"}, {"name": "Wooden Backdrop, 10x9", "cents": 20000, "label": "1 week", "slug": "wooden-backdrop-10x9", "img": "wooden-backdrop-10x9"}, {"name": "Lighted Rustic Backdrop Fence", "cents": 6000, "label": "1 week", "slug": "lighted-rustic-backdrop-fence", "img": "lighted-rustic-backdrop-fence"}, {"name": "Arched Display, White", "cents": 7500, "label": "1 week", "slug": "arched-display-white", "img": "arched-display-white"}, {"name": "Arch Decor, Custom", "cents": 30000, "label": "1 week", "slug": "arch-decor-custom", "img": "arch-decor-custom"}, {"name": "Arch Decor, Premade", "cents": 15000, "label": "1 week", "slug": "arch-decor", "img": "arch-decor"}, {"name": "XL Arch Florals, White Neutrals", "cents": 20000, "label": "1 week", "slug": "xl-arch-florals-white-neutrals", "img": "xl-arch-florals-white-neutrals"}, {"name": "Arch Floral Set, Neutral Browns", "cents": 15000, "label": "1 week", "slug": "arch-floral-set-neutral-browns", "img": "arch-floral-set-neutral-browns"}, {"name": "Ivory Swag Floral", "cents": 5000, "label": "1 week", "slug": "ivory-swag", "img": "ivory-swag"}, {"name": "Hydrangea Baskets", "cents": 20000, "label": "1 week", "slug": "hydrangea-baskets-5-available", "img": "hydrangea-baskets-5-available"}, {"name": "Basket Accent Florals", "cents": 20000, "label": "1 week", "slug": "basket-accent-florals", "img": "basket-accent-florals"}, {"name": "Orange Accent Floral (2 pieces)", "cents": 10000, "label": "1 week", "slug": "orange-accent-floral-2-pieces", "img": "orange-accent-floral-2-pieces"}, {"name": "Neutral Brown Floral Set (15 pieces)", "cents": 70000, "label": "1 week", "slug": "neutral-brown-floral-set-15-pieces", "img": "neutral-brown-floral-set-15-pieces"}, {"name": "Neutral Orange Floral Set (4 pieces)", "cents": 25000, "label": "1 week", "slug": "neutral-orange-floral-set-4-piece", "img": "neutral-orange-floral-set-4-piece"}, {"name": "Black and White Floral Balls (set of 3)", "cents": 10000, "label": "1 week", "slug": "black-and-white-floral-ball-set", "img": "black-and-white-floral-ball-set"}, {"name": "White and Green Floral Ball Set", "cents": 30000, "label": "1 week", "slug": "white-and-green-floral-ball-set", "img": "white-and-green-floral-ball-set"}, {"name": "Fall Dried Floral Set with Swag", "cents": 15000, "label": "1 week", "slug": "fall-dried-floral-flower-set-with-swag", "img": "fall-dried-floral-flower-set-with-swag"}, {"name": "Neutral Flower Set: Brown, Ivory, White", "cents": 69000, "label": "1 week", "slug": "neutral-flower-set-brown-ivory-white", "img": "neutral-flower-set-brown-ivory-white"}, {"name": "Floral Urns (set of 2)", "cents": 5000, "label": "1 week", "slug": "floral-urns-set-of-2", "img": "floral-urns-set-of-2"}, {"name": "Gold 10 inch Floral Pot", "cents": 2000, "label": "1 week", "slug": "gold-10-floral-pot", "img": "gold-10-floral-pot"}, {"name": "Tall Gold Centerpiece Stand", "cents": 1500, "label": "1 week", "slug": "tall-gold-centerpiece-stand-stand-only", "img": "tall-gold-centerpiece-stand-stand-only"}, {"name": "Centerpieces, Neutral Brown Set", "cents": 3000, "label": "1 week", "slug": "center-pieces-neutral-brown-set", "img": "center-pieces-neutral-brown-set"}, {"name": "Pampas Filled Growler, Statement", "cents": 3500, "label": "1 week", "slug": "pampas-filled-growler-statement", "img": "pampas-filled-growler-statement"}, {"name": "Pampas Filled Growler, Standard", "cents": 2800, "label": "1 week", "slug": "pampas-filled-growler-standard", "img": "pampas-filled-growler-standard"}, {"name": "Glass Growler (1 gallon)", "cents": 1500, "label": "1 week", "slug": "glass-growler", "img": "glass-growler"}, {"name": "Mirrored Table Accents", "cents": 200, "label": "1 week", "slug": "mirrored-table-accents", "img": "mirrored-table-accents"}, {"name": "Gold Small Vase and Candle Set", "cents": 1000, "label": "1 week", "slug": "gold-small-vase-candle-set", "img": "gold-small-vase-candle-set"}, {"name": "Cylinder Vases", "cents": 300, "label": "1 week", "slug": "cylinder-vases", "img": "cylinder-vases"}, {"name": "Bud Vases, Various Styles", "cents": 200, "label": "1 week", "slug": "bud-vases-various-styles", "img": "bud-vases-various-styles"}, {"name": "Amber Vases (set of 2)", "cents": 600, "label": "1 week", "slug": "amber-vase-set-of-2", "img": "amber-vase-set-of-2"}, {"name": "Bottle Vase Table Numbers (set of 24)", "cents": 5000, "label": "1 week", "slug": "bottle-vase-table-number", "img": "bottle-vase-table-number"}, {"name": "Table Numbers (sets)", "cents": 2000, "label": "1 week", "slug": "table-numbers-sets", "img": "table-numbers-sets"}, {"name": "Cheesecloth Runners (set of 10)", "cents": 5000, "label": "1 week", "slug": "cheese-cloth-runners-set-of-10", "img": "cheese-cloth-runners-set-of-10"}, {"name": "Colorful Goblets", "cents": 100, "label": "1 week", "slug": "colorful-goblet-set", "img": "colorful-goblet-set"}, {"name": "Vintage Books (set of 3)", "cents": 700, "label": "1 week", "slug": "vintage-book-accent-set-of-3", "img": "vintage-book-accent-set-of-3"}, {"name": "Accent Pieces: Navy, Ivory, Burnt Orange, Brown", "cents": 25000, "label": "1 week", "slug": "accent-pieces-navy-ivory-burnt-orange-brown", "img": "accent-pieces-navy-ivory-burnt-orange-brown"}, {"name": "Emerald Green Armless Velvet Loveseat", "cents": 17500, "label": "1 week", "slug": "emerald-green-armless-velvet-loveseat", "img": "emerald-green-armless-velvet-loveseat"}, {"name": "Emerald Green Loveseat and Chair", "cents": 25000, "label": "1 week", "slug": "emerald-green-loveseat-and-chair", "img": "emerald-green-loveseat-and-chair"}, {"name": "Emerald Love Seat", "cents": 20000, "label": "1 week", "slug": "emerald-love-seat", "img": "emerald-love-seat"}, {"name": "Tufted Sofa", "cents": 20000, "label": "1 week", "slug": "tufted-sofa-rental", "img": "tufted-sofa-rental"}, {"name": "Vintage Cream Sofa", "cents": 20000, "label": "1 week", "slug": "vintage-cream-sofa", "img": "vintage-cream-sofa"}, {"name": "Church Pew", "cents": 12500, "label": "1 week", "slug": "church-pews", "img": "church-pews"}, {"name": "Church Pews (set of 10)", "cents": 100000, "label": "1 week", "slug": "church-pews-set-of-10", "img": "church-pews-set-of-10"}, {"name": "Champagne Fountain, Ivory", "cents": 15000, "label": "1 week", "slug": "champagne-fountain-ivory", "img": "champagne-fountain-ivory"}, {"name": "Champagne Fountain, Silver", "cents": 15000, "label": "1 week", "slug": "champagne-foundation-silver", "img": "champagne-foundation-silver"}, {"name": "Champagne Wall, Boxwood", "cents": 15000, "label": "1 week", "slug": "champagne-wall-boxwood", "img": "champagne-wall-boxwood"}, {"name": "Champagne Wall, Wooden", "cents": 17500, "label": "1 week", "slug": "champagne-wall-wooden", "img": "champagne-wall-wooden"}, {"name": "Portable Outdoor Bar", "cents": 30000, "label": "1 week", "slug": "portable-outdoor-bar", "img": "portable-outdoor-bar"}, {"name": "Gold and Ivory Dessert Displays (set of 8)", "cents": 6000, "label": "1 week", "slug": "gold-ivory-dessert-display-collection-set-of-8", "img": "gold-ivory-dessert-display-collection-set-of-8"}, {"name": "Donut Board", "cents": 5000, "label": "1 week", "slug": "donut-board", "img": "donut-board"}, {"name": "Wooden Dessert Stands (set)", "cents": 2000, "label": "1 week", "slug": "wooden-dessert-stands-set", "img": "wooden-dessert-stands-set"}, {"name": "Rustic Tiered Dessert Stand", "cents": 2500, "label": "1 week", "slug": "rustic-tiered-dessert-stand", "img": "rustic-tiered-dessert-stand"}, {"name": "Mr & Mrs Lighted Letters, about 4 ft", "cents": 30000, "label": "1 week", "slug": "mr-mrs-lighted-letters-aprox-4-ft-tall", "img": "mr-mrs-lighted-letters-aprox-4-ft-tall"}, {"name": "LOVE Lighted Letters, 4x9 ft", "cents": 30000, "label": "1 week", "slug": "love-lighted-letters-4ftx9ft", "img": "love-lighted-letters-4ftx9ft"}, {"name": "Gold Open-Frame Lanterns (set of 4)", "cents": 4000, "label": "1 week", "slug": "gold-open-frame-lantern-collection-set-of-4", "img": "gold-open-frame-lantern-collection-set-of-4"}, {"name": "Gold Open Lanterns, XL (set of 2)", "cents": 5000, "label": "1 week", "slug": "lanterns-gold-open-lantern-set-of-2", "img": "lanterns-gold-open-lantern-set-of-2"}, {"name": "Gold Lanterns, Medium (set of 2)", "cents": 2000, "label": "1 week", "slug": "lanterns-gold-medium-set-of-2", "img": "lanterns-gold-medium-set-of-2"}, {"name": "White Lanterns, Medium (set of 2)", "cents": 2000, "label": "1 week", "slug": "lanterns-white-medium-set-of-2", "img": "lanterns-white-medium-set-of-2"}, {"name": "Wire Lanterns (set of 2)", "cents": 2000, "label": "1 week", "slug": "wire-lanterns-set-of-2", "img": "wire-lanterns-set-of-2"}, {"name": "Small Lanterns", "cents": 500, "label": "1 week", "slug": "lanterns-small", "img": "lanterns-small"}, {"name": "Candelabras (set of 2)", "cents": 2500, "label": "1 week", "slug": "candelabras-set-of-2", "img": "candelabras-set-of-2"}, {"name": "LED Sign: Mr. & Mrs.", "cents": 2500, "label": "1 week", "slug": "led-lighted-sign-mr-mrs", "img": "led-lighted-sign-mr-mrs"}, {"name": "LED Sign: Drunk in Love", "cents": 2500, "label": "1 week", "slug": "led-lighted-sign-drunk-in-love", "img": "led-lighted-sign-drunk-in-love"}, {"name": "LED Sign: But First, Champagne", "cents": 2500, "label": "1 week", "slug": "led-lighted-sign-but-first-chapagne", "img": "led-lighted-sign-but-first-chapagne"}, {"name": "Statement Mirror", "cents": 15000, "label": "1 week", "slug": "statement-mirror", "img": "statement-mirror"}, {"name": "Seating Chart Mirror", "cents": 7500, "label": "1 week", "slug": "seating-chart-mirror", "img": "seating-chart-mirror"}, {"name": "Seating Chart, Personalized, XL Lighted", "cents": 20000, "label": "1 week", "slug": "seating-chart-personalized-xl-lighted", "img": "seating-chart-personalized-xl-lighted"}, {"name": "Seating Chart Windows", "cents": 2500, "label": "1 week", "slug": "seating-chart-windows", "img": "seating-chart-windows"}, {"name": "Gold Ornate Mirror Signs (set of 4)", "cents": 3500, "label": "1 week", "slug": "gold-ornate-mirror-signs-set-of-4", "img": "gold-ornate-mirror-signs-set-of-4"}, {"name": "Welcome Sign Flower Box", "cents": 2000, "label": "1 week", "slug": "welcome-sign-flower-box", "img": "welcome-sign-flower-box"}, {"name": "Black Metal Sign Stand", "cents": 2000, "label": "1 week", "slug": "black-metal-sign-stand", "img": "black-metal-sign-stand"}, {"name": "Vintage Newspaper Program Stand", "cents": 10000, "label": "1 week", "slug": "newspaper-program-stand", "img": "newspaper-program-stand"}, {"name": "Cards and Gifts Sign", "cents": 1000, "label": "1 week", "slug": "signage-cards-gifts", "img": "signage-cards-gifts"}, {"name": "How Sweet It Is Sign", "cents": 1500, "label": "1 week", "slug": "signage-how-sweet-it-is", "img": "signage-how-sweet-it-is"}, {"name": "Reserved Signs (set)", "cents": 1000, "label": "1 week", "slug": "reserved-sign-sets", "img": "reserved-sign-sets"}, {"name": "The Kissing Menu", "cents": 5000, "label": "1 week", "slug": "the-kissing-menu", "img": "the-kissing-menu"}, {"name": "Vinyl Accents (each)", "cents": 2500, "label": "1 week", "slug": "vinyl-accents-each-item", "img": "vinyl-accents-each-item"}, {"name": "Telephone Booth", "cents": 35000, "label": "1 week", "slug": "telephone-booth-rental", "img": "telephone-booth-rental"}, {"name": "Audio Guest Book", "cents": 7500, "label": "1 week", "slug": "audio-guest-book", "img": "audio-guest-book"}, {"name": "Audio Guest Book 2", "cents": 7500, "label": "1 week", "slug": "audio-guestbook-2", "img": "audio-guestbook-2"}, {"name": "Wooden Guest Log", "cents": 7500, "label": "1 week", "slug": "wooden-guest-log", "img": "wooden-guest-log"}, {"name": "White Column Pedestals (set of 2)", "cents": 10000, "label": "1 week", "slug": "white-column-pedestal-set-of-2", "img": "white-column-pedestal-set-of-2"}, {"name": "Polaroid Photo Booth Prop", "cents": 5000, "label": "1 week", "slug": "polaroid-photo-booth-prop", "img": "polaroid-photo-booth-prop"}, {"name": "White Pallet Photo Display", "cents": 5000, "label": "1 week", "slug": "white-pallet-photo-display", "img": "white-pallet-photo-display"}, {"name": "Spinning Kissing Wheel", "cents": 10000, "label": "1 week", "slug": "spinning-kissing-wheel", "img": "spinning-kissing-wheel"}, {"name": "Heel Garage", "cents": 5000, "label": "1 week", "slug": "heel-garage", "img": "heel-garage"}, {"name": "Yard Jenga", "cents": 5000, "label": "1 week", "slug": "yard-jenga", "img": "yard-jenga"}, {"name": "Wooden Display Stands, Large (set of 4)", "cents": 10000, "label": "1 week", "slug": "wooden-large-display-stands-set-of-4", "img": "wooden-large-display-stands-set-of-4"}, {"name": "Wooden Raw Crates", "cents": 500, "label": "1 week", "slug": "wooden-raw-crates", "img": "wooden-raw-crates"}, {"name": "Wooden Accent Pieces", "cents": 1000, "label": "1 week", "slug": "wooden-accent-pieces", "img": "wooden-accent-pieces"}, {"name": "Mr. & Mrs. Ring Box", "cents": 500, "label": "1 week", "slug": "mr-mrs-ring-box", "img": "mr-mrs-ring-box"}];
 
   var STYLES = [
-    {id:"rustic",  name:"Rustic",   desc:"Barn wood, barrels, warm string light glow."},
-    {id:"boho",    name:"Boho",     desc:"Pampas, dried texture, soft neutral palettes."},
-    {id:"classic", name:"Classic",  desc:"Ivory, candlelight, clean and timeless."},
-    {id:"modern",  name:"Modern",   desc:"Clean lines, acrylic, neon, black and white."},
-    {id:"glam",    name:"Glam",     desc:"Gold, mirror, marquee letters, sparkle."},
-    {id:"vintage", name:"Vintage",  desc:"Antique dressers, church pews, old world charm."},
-    {id:"garden",  name:"Garden",   desc:"Greenery walls, boxwood, fresh and outdoor."},
-    {id:"moody",   name:"Moody",    desc:"Deep emerald, dark wood, dramatic and rich."}
+    {id:"rustic",  name:"Rustic",   desc:"Barn wood, barrels and string lights."},
+    {id:"boho",    name:"Boho",     desc:"Pampas grass, dried flowers and soft neutrals."},
+    {id:"classic", name:"Classic",  desc:"Ivory, candles and white flowers."},
+    {id:"modern",  name:"Modern",   desc:"Simple shapes, neon signs, black and white."},
+    {id:"glam",    name:"Glam",     desc:"Gold, mirrors and big lighted letters."},
+    {id:"vintage", name:"Vintage",  desc:"Church pews, old sofas and antique frames."},
+    {id:"garden",  name:"Garden",   desc:"Boxwood walls and lots of greenery."},
+    {id:"moody",   name:"Moody",    desc:"Emerald green, dark wood and candlelight."}
   ];
 
   var PRIORITIES = [
@@ -616,7 +616,7 @@ footer.legal a{color:var(--rose-deeper)}
       });
       CATALOG = normalise(j.data || [], photos);
       if (!CATALOG.length) throw new Error("empty");
-      status.textContent = CATALOG.length + " pieces loaded at today's prices.";
+      status.textContent = CATALOG.length + " rentals to choose from.";
       status.removeAttribute("data-tone");
     })
     .catch(function(){
@@ -628,7 +628,7 @@ footer.legal a{color:var(--rose-deeper)}
           scale:!!t.scale, events:t.events||null
         };
       }).filter(function(x){ var t = TAGS[x.slug]; return !(t && t.exclude); });
-      status.textContent = "Showing our most recent saved prices. We will confirm the current rate when you reserve.";
+      status.textContent = "These prices may have changed, so check the store for today's.";
       status.setAttribute("data-tone","warn");
     });
   }
@@ -774,15 +774,15 @@ footer.legal a{color:var(--rose-deeper)}
 
   function buildAll(){
     var made = [
-      buildPackage({name:"The Essentials", kicker:"Room to breathe", fill:0.60, max:10, mode:"lean",
+      buildPackage({name:"Keep it simple", kicker:"Well under budget", fill:0.60, max:10, mode:"lean",
         bias:{signage:3, tabletop:3, centerpiece:2},
-        blurb:"The pieces that carry the room, with budget left over for the rest of the day."}),
-      buildPackage({name:"The Full Look",  kicker:"Close to your budget", fill:0.95, max:16, mode:"balanced",
+        blurb:"The basics, with money left over for everything else."}),
+      buildPackage({name:"The whole room",  kicker:"Close to your budget", fill:0.95, max:16, mode:"balanced",
         bias:{florals:3, guestbook:2, dessert:2, tabletop:1},
-        blurb:"Every corner styled, spending close to the full number you gave us."}),
-      buildPackage({name:"Statement First",kicker:"One big moment", fill:0.95, max:15, mode:"statement",
+        blurb:"More decor in more places, using most of your budget."}),
+      buildPackage({name:"One big piece",kicker:"Start with a standout", fill:0.95, max:15, mode:"statement",
         bias:{lighting:3, backdrop:3, lounge:3, photo:2},
-        blurb:"One piece everybody photographs, then simple styling around it."})
+        blurb:"Starts with something large, like an arch or a sofa, and adds smaller things around it."})
     ];
     /* at smaller budgets two of these can land on the same answer, so only show the distinct ones */
     var seen = {};
@@ -861,9 +861,9 @@ footer.legal a{color:var(--rose-deeper)}
     var shown = (state.showAll || list.length <= PAGE) ? list : list.slice(0, PAGE);
 
     el("browseCount").textContent = (shown.length < list.length)
-      ? "Showing the " + shown.length + " pieces closest to your look, out of " + list.length + " in the collection."
+      ? "Showing the " + shown.length + " pieces closest to your look, out of " + list.length + "."
       : list.length + " piece" + (list.length===1?"":"s") +
-        (state.filter==="all" ? " in the collection." : " in " + (CAT_LABELS[state.filter]||state.filter).toLowerCase() + ".");
+        (state.filter==="all" ? "." : " in " + (CAT_LABELS[state.filter]||state.filter).toLowerCase() + ".");
 
     var more = el("showAllBtn");
     if (list.length > PAGE){
@@ -903,7 +903,7 @@ footer.legal a{color:var(--rose-deeper)}
 
     var note = el("meterNote");
     if (!state.cart.length) note.textContent = "";
-    else if (over) note.textContent = "You are " + money(total-cap) + " over the budget you set. Still worth asking about.";
+    else if (over) note.textContent = "You are " + money(total-cap) + " over the budget you set. You can take something out, or ask us about it.";
     else note.textContent = money(cap-total) + " left to spend.";
     note.setAttribute("data-over", over ? "true" : "false");
 
@@ -1004,12 +1004,11 @@ footer.legal a{color:var(--rose-deeper)}
     readForm();
     buildAll();
     renderPackages();
-    var words = ["One way","Two ways","Three ways"];
-    el("resultsH").textContent = (words[state.packages.length-1] || "A few ways") + " to spend it";
+    el("resultsH").textContent = state.packages.length === 1 ? "An idea to start with" : "A few ideas to start with";
     var best = state.packages.reduce(function(m,p){ return Math.max(m, p.total); }, 0);
     el("resultsSub").textContent = (best < state.budget*100*0.6)
-      ? "Every piece below comes from the live collection at today's prices. Your budget covers more than the collection has in your look, so there is money left for delivery, setup and anything we can source for you."
-      : "Every piece below comes from the live collection at today's prices. Pick the one closest to what you pictured, then make it yours.";
+      ? "This look comes in well under your budget, so you'd have money left for delivery or setup. You can also add more in the next step."
+      : "Pick the one that's closest to what you had in mind. You can change anything in the next step.";
     el("results").hidden = false;
     el("results").focus();
     el("results").scrollIntoView({behavior:"smooth",block:"start"});
